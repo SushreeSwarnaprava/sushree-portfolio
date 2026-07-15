@@ -1,0 +1,168 @@
+/* ============================================================
+   LAYOUT — page shell, section grids, responsive rules
+   ============================================================ */
+
+/* ---- Nav shell ---- */
+.site-header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 100;
+  background: rgba(248, 245, 240, 0.88);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.nav-row {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: var(--space-2) var(--space-4);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ---- Hero ---- */
+.hero {
+  padding-top: calc(var(--space-8) + 60px);
+  padding-bottom: var(--space-7);
+  border-top: none;
+}
+
+.hero-identity {
+  margin-top: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.hero-actions {
+  margin-top: var(--space-5);
+}
+
+/* ---- About ---- */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+@media (max-width: 760px) {
+  .about-grid { grid-template-columns: 1fr; gap: var(--space-4); }
+}
+
+/* ---- Experience timeline ---- */
+.timeline {
+  position: relative;
+  margin-top: var(--space-5);
+  padding-left: var(--space-4);
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: 8px;
+  bottom: 8px;
+  width: 1px;
+  background: var(--color-border);
+}
+
+.timeline-entry {
+  position: relative;
+  padding-bottom: var(--space-6);
+}
+.timeline-entry:last-child { padding-bottom: 0; }
+
+.timeline-entry::before {
+  content: "";
+  position: absolute;
+  left: calc(-1 * var(--space-4) + 0px);
+  top: 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-bg);
+  border: 1px solid var(--color-accent);
+}
+
+.timeline-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-1);
+}
+
+/* ---- Signature project ---- */
+.project-panel {
+  margin-top: var(--space-5);
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  padding: var(--space-5);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: var(--space-6);
+}
+
+@media (max-width: 760px) {
+  .project-grid { grid-template-columns: 1fr; }
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-top: var(--space-3);
+}
+
+.project-actions {
+  margin-top: var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+/* ---- Principles ---- */
+.principles-grid {
+  margin-top: var(--space-5);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: var(--color-border);
+  border: 1px solid var(--color-border);
+}
+
+@media (max-width: 640px) {
+  .principles-grid { grid-template-columns: 1fr; }
+}
+
+.principle-card {
+  background: var(--color-card);
+  padding: var(--space-4);
+}
+
+/* ---- Connect ---- */
+.connect-grid {
+  margin-top: var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+}
+
+/* ---- Footer ---- */
+.site-footer {
+  padding: var(--space-6) 0 var(--space-5);
+  border-top: 1px solid var(--color-border);
+}
+
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--space-3);
+}

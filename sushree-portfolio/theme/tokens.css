@@ -1,0 +1,45 @@
+/* ============================================================
+   THEME TOKENS
+   Single source of truth for color, type and spacing.
+   Nothing outside this file should hardcode a hex value.
+   ============================================================ */
+
+:root {
+  /* ---- Color ---- */
+  --color-bg: #F8F5F0;        /* Warm Ivory   */
+  --color-card: #FCFAF7;      /* Soft Linen   */
+  --color-text: #232323;      /* Rich Charcoal */
+  --color-text-soft: #666666; /* Warm Grey    */
+  --color-accent: #B28A44;    /* Muted Gold   */
+  --color-accent-deep: #8F6C33;
+  --color-border: #E1DCD2;    /* subtle warm grey */
+
+  /* ---- Type ---- */
+  --font-display: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --size-h1: clamp(44px, 7vw, 88px);
+  --size-h2: clamp(28px, 3.6vw, 40px);
+  --size-h3: clamp(20px, 2.4vw, 24px);
+  --size-body: 17px;
+  --size-small: 13.5px;
+  --size-eyebrow: 12.5px;
+
+  /* ---- Spacing scale (8px base) ---- */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+  --space-7: 96px;
+  --space-8: 140px;
+
+  /* ---- Layout ---- */
+  --content-max: 900px;
+  --radius: 0px; /* editorial, no rounded-corner trend */
+
+  /* ---- Motion ---- */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration: 0.7s;
+}
